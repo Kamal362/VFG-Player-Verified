@@ -1,0 +1,213 @@
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="vfg-architecture" name="VFG Player v2.9.1">
+    <mxGraphModel dx="1264" dy="1086" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="720" background="light-dark(#F5F7FA,#000000)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=32;fontColor=#183048;fontStyle=1;" value="Vestibular First Goggle Player" vertex="1">
+          <mxGeometry height="39" width="1045" x="32" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#516475;fontStyle=0;" value="SYSTEM ARCHITECTURE  •  Browser-based dual-eye capture, recording and replay" vertex="1">
+          <mxGeometry height="22" width="1060" x="34" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="badge" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#183048;strokeColor=#183048;fontFamily=Arial;fontSize=20;fontColor=#183048;" value="&lt;b&gt;&lt;font color=&quot;#FFFFFF&quot;&gt;v2.9.1&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="36" width="120" x="1115" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="hardware" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CDD7E1;fontFamily=Arial;fontSize=14;fontColor=#183048;" value="" vertex="1">
+          <mxGeometry height="269" width="176" x="32" y="93" as="geometry" />
+        </mxCell>
+        <mxCell id="browser" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9CB5CD;fontFamily=Arial;fontSize=14;fontColor=#183048;" value="" vertex="1">
+          <mxGeometry height="589" width="836" x="227" y="93" as="geometry" />
+        </mxCell>
+        <mxCell id="files" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CDD7E1;fontFamily=Arial;fontSize=14;fontColor=#183048;" value="" vertex="1">
+          <mxGeometry height="589" width="166" x="1082" y="93" as="geometry" />
+        </mxCell>
+        <mxCell id="context" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CDD7E1;fontFamily=Arial;fontSize=14;fontColor=#183048;" value="" vertex="1">
+          <mxGeometry height="272" width="176" x="32" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="hardware-heading" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#183048;fontStyle=1;" value="HARDWARE INPUTS" vertex="1">
+          <mxGeometry height="25" width="150" x="45" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="browser-heading" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#183048;fontStyle=1;" value="BROWSER APPLICATION" vertex="1">
+          <mxGeometry height="25" width="410" x="245" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="runtime" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#516475;fontStyle=0;" value="React  •  HTML / CSS / JavaScript" vertex="1">
+          <mxGeometry height="23" width="380" x="665" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="files-heading" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#183048;fontStyle=1;" value="LOCAL FILES" vertex="1">
+          <mxGeometry height="25" width="141" x="1094" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="context-heading" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#183048;fontStyle=1;" value="ON-DEVICE" vertex="1">
+          <mxGeometry height="24" width="150" x="45" y="423" as="geometry" />
+        </mxCell>
+        <mxCell id="context-0" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#183048;fontStyle=0;" value="No remote backend" vertex="1">
+          <mxGeometry height="19" width="150" x="45" y="454" as="geometry" />
+        </mxCell>
+        <mxCell id="context-1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#183048;fontStyle=0;" value="No external player" vertex="1">
+          <mxGeometry height="19" width="150" x="45" y="473" as="geometry" />
+        </mxCell>
+        <mxCell id="context-2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#183048;fontStyle=0;" value="Browser permission" vertex="1">
+          <mxGeometry height="19" width="150" x="45" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="context-3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#183048;fontStyle=0;" value="&amp;amp; local file access" vertex="1">
+          <mxGeometry height="19" width="150" x="45" y="511" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-heading" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#183048;fontStyle=1;" value="FLOW LEGEND" vertex="1">
+          <mxGeometry height="22" width="150" x="45" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-blue" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2664A3;strokeColor=#2664A3;fontFamily=Arial;fontSize=14;fontColor=#183048;" value="" vertex="1">
+          <mxGeometry height="7" width="24" x="46" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-text-blue" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#516475;fontStyle=0;" value="Live preview" vertex="1">
+          <mxGeometry height="20" width="108" x="78" y="573" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-green" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#167C72;strokeColor=#167C72;fontFamily=Arial;fontSize=14;fontColor=#183048;" value="" vertex="1">
+          <mxGeometry height="7" width="24" x="46" y="607" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-text-green" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#516475;fontStyle=0;" value="Record / replay" vertex="1">
+          <mxGeometry height="20" width="108" x="78" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-amber" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#AD731D;strokeColor=#AD731D;fontFamily=Arial;fontSize=14;fontColor=#183048;" value="" vertex="1">
+          <mxGeometry height="7" width="24" x="46" y="634" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-text-amber" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#516475;fontStyle=0;" value="Settings" vertex="1">
+          <mxGeometry height="20" width="108" x="78" y="627" as="geometry" />
+        </mxCell>
+        <mxCell id="device" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E8F2FC;strokeColor=#ACC9E5;fontFamily=Arial;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;fontColor=#183048;fontSize=12;" value="&lt;div style=&quot;font-size: 16px; font-weight: bold; color:#2664A3; margin-bottom: 6px;&quot;&gt;Device manager&lt;/div&gt;&lt;div style=&quot;font-size: 12.5px; line-height: 1.4; color:#183048;&quot;&gt;Enumerate available devices&lt;br&gt;getUserMedia; assign / swap&lt;br&gt;Reconnect when permitted&lt;/div&gt;" vertex="1">
+          <mxGeometry height="101" width="215" x="245" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="scene" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E8F2FC;strokeColor=#ACC9E5;fontFamily=Arial;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;fontColor=#183048;fontSize=12;" value="&lt;div style=&quot;font-size: 16px; font-weight: bold; color:#2664A3; margin-bottom: 6px;&quot;&gt;Scene &amp;amp; feed controller&lt;/div&gt;&lt;div style=&quot;font-size: 12.5px; line-height: 1.4; color:#183048;&quot;&gt;Six modes; shortcuts 1, 2, 3&lt;br&gt;Eye zoom, drag / re-center&lt;br&gt;Fixed upper-right room inset&lt;/div&gt;" vertex="1">
+          <mxGeometry height="101" width="243" x="482" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="live" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E8F2FC;strokeColor=#ACC9E5;fontFamily=Arial;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;fontColor=#183048;fontSize=12;" value="&lt;div style=&quot;font-size: 16px; font-weight: bold; color:#2664A3; margin-bottom: 6px;&quot;&gt;Live capture view&lt;/div&gt;&lt;div style=&quot;font-size: 12.5px; line-height: 1.4; color:#183048;&quot;&gt;HTML video + React state&lt;br&gt;Right / left / room camera previews&lt;br&gt;Fullscreen and capture status&lt;/div&gt;" vertex="1">
+          <mxGeometry height="101" width="298" x="747" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="mic" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E8F5F1;strokeColor=#B2D9D1;fontFamily=Arial;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;fontColor=#183048;fontSize=12;" value="&lt;div style=&quot;font-size: 16px; font-weight: bold; color:#167C72; margin-bottom: 6px;&quot;&gt;Microphone controller&lt;/div&gt;&lt;div style=&quot;font-size: 12.5px; line-height: 1.4; color:#183048;&quot;&gt;Optional audio input&lt;br&gt;Browser microphone permission&lt;br&gt;Enable / disable audio&lt;/div&gt;" vertex="1">
+          <mxGeometry height="102" width="215" x="245" y="287" as="geometry" />
+        </mxCell>
+        <mxCell id="canvas" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E8F5F1;strokeColor=#B2D9D1;fontFamily=Arial;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;fontColor=#183048;fontSize=12;" value="&lt;div style=&quot;font-size: 16px; font-weight: bold; color:#167C72; margin-bottom: 6px;&quot;&gt;Canvas compositor&lt;/div&gt;&lt;div style=&quot;font-size: 12.5px; line-height: 1.4; color:#183048;&quot;&gt;Canvas 2D + captureStream(30)&lt;br&gt;Render the current view only&lt;br&gt;Eye transforms / fixed room inset&lt;/div&gt;" vertex="1">
+          <mxGeometry height="102" width="243" x="482" y="287" as="geometry" />
+        </mxCell>
+        <mxCell id="encoder" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E8F5F1;strokeColor=#B2D9D1;fontFamily=Arial;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;fontColor=#183048;fontSize=12;" value="&lt;div style=&quot;font-size: 16px; font-weight: bold; color:#167C72; margin-bottom: 6px;&quot;&gt;MediaRecorder / encoder&lt;/div&gt;&lt;div style=&quot;font-size: 12.5px; line-height: 1.4; color:#183048;&quot;&gt;Composite video + optional audio&lt;br&gt;Supported recording format&lt;br&gt;Filename and recorded Blob&lt;/div&gt;" vertex="1">
+          <mxGeometry height="102" width="298" x="747" y="287" as="geometry" />
+        </mxCell>
+        <mxCell id="replay" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E8F5F1;strokeColor=#B2D9D1;fontFamily=Arial;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;fontColor=#183048;fontSize=12;" value="&lt;div style=&quot;font-size: 16px; font-weight: bold; color:#167C72; margin-bottom: 6px;&quot;&gt;Replay library &amp;amp; player&lt;/div&gt;&lt;div style=&quot;font-size: 12.5px; line-height: 1.4; color:#183048;&quot;&gt;Built-in video playback&lt;br&gt;Playback controls; local video selection&lt;br&gt;Fullscreen replay / autoplay option&lt;/div&gt;" vertex="1">
+          <mxGeometry height="98" width="298" x="747" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="persist" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFF3DF;strokeColor=#E8CCA0;fontFamily=Arial;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;fontColor=#183048;fontSize=12;" value="&lt;div style=&quot;font-size: 16px; font-weight: bold; color:#AD731D; margin-bottom: 6px;&quot;&gt;Browser persistence&lt;/div&gt;&lt;div style=&quot;font-size: 12.5px; line-height: 1.4; color:#183048;&quot;&gt;localStorage: preferences&lt;br&gt;IndexedDB: recording folder&lt;br&gt;Restore in the same browser&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="215" x="245" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="settings" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFF3DF;strokeColor=#E8CCA0;fontFamily=Arial;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;fontColor=#183048;fontSize=12;" value="&lt;div style=&quot;font-size: 16px; font-weight: bold; color:#AD731D; margin-bottom: 6px;&quot;&gt;Settings controller&lt;/div&gt;&lt;div style=&quot;font-size: 12.5px; line-height: 1.4; color:#183048;&quot;&gt;Camera assignments, resolution&lt;br&gt;Recording, filename and playback&lt;br&gt;Apply saved / imported settings&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="243" x="482" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="export" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFF3DF;strokeColor=#E8CCA0;fontFamily=Arial;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;fontColor=#183048;fontSize=12;" value="&lt;div style=&quot;font-size: 16px; font-weight: bold; color:#AD731D; margin-bottom: 6px;&quot;&gt;JSON settings import / export&lt;/div&gt;&lt;div style=&quot;font-size: 12.5px; line-height: 1.4; color:#183048;&quot;&gt;Download settings JSON&lt;br&gt;Manually choose a JSON file to load&lt;br&gt;Transfer settings between browsers&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="298" x="747" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="video" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E8F5F1;strokeColor=#B2D9D1;fontFamily=Arial;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;fontColor=#183048;fontSize=12;" value="&lt;div style=&quot;font-size: 14px; font-weight: bold; color:#167C72; margin-bottom: 6px;&quot;&gt;Saved videos&lt;/div&gt;&lt;div style=&quot;font-size: 12px; line-height: 1.4; color:#183048;&quot;&gt;Selected folder&lt;br&gt;or Downloads&lt;br&gt;Recorded media&lt;/div&gt;" vertex="1">
+          <mxGeometry height="102" width="141" x="1094" y="287" as="geometry" />
+        </mxCell>
+        <mxCell id="existing" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E8F5F1;strokeColor=#B2D9D1;fontFamily=Arial;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;fontColor=#183048;fontSize=12;" value="&lt;div style=&quot;font-size: 14px; font-weight: bold; color:#167C72; margin-bottom: 6px;&quot;&gt;Existing videos&lt;/div&gt;&lt;div style=&quot;font-size: 12px; line-height: 1.4; color:#183048;&quot;&gt;Local video files&lt;br&gt;Manual file selection&lt;/div&gt;" vertex="1">
+          <mxGeometry height="98" width="141" x="1094" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="json" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFF3DF;strokeColor=#E8CCA0;fontFamily=Arial;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;fontColor=#183048;fontSize=12;" value="&lt;div style=&quot;font-size: 14px; font-weight: bold; color:#AD731D; margin-bottom: 6px;&quot;&gt;Settings file&lt;/div&gt;&lt;div style=&quot;font-size: 12px; line-height: 1.4; color:#183048;&quot;&gt;vfg-player-&lt;br&gt;settings.json&lt;br&gt;User-managed&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="141" x="1094" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="right" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F0F4F8;strokeColor=#D0DAE4;fontFamily=Arial;fontSize=13;fontColor=#183048;" value="&lt;b&gt;Right-eye camera&lt;/b&gt;" vertex="1">
+          <mxGeometry height="44" width="150" x="45" y="141" as="geometry" />
+        </mxCell>
+        <mxCell id="left" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F0F4F8;strokeColor=#D0DAE4;fontFamily=Arial;fontSize=13;fontColor=#183048;" value="&lt;b&gt;Left-eye camera&lt;/b&gt;" vertex="1">
+          <mxGeometry height="44" width="150" x="45" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="room" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F0F4F8;strokeColor=#D0DAE4;fontFamily=Arial;fontSize=13;fontColor=#183048;" value="&lt;b&gt;Room webcam&lt;/b&gt;" vertex="1">
+          <mxGeometry height="44" width="150" x="45" y="249" as="geometry" />
+        </mxCell>
+        <mxCell id="audio" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F0F4F8;strokeColor=#D0DAE4;fontFamily=Arial;fontSize=13;fontColor=#183048;" value="&lt;b&gt;Microphone (optional)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="44" width="150" x="45" y="303" as="geometry" />
+        </mxCell>
+        <mxCell id="live-heading" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=11;fontColor=#2664A3;fontStyle=1;" value="LIVE CAPTURE" vertex="1">
+          <mxGeometry height="16" width="210" x="245" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="record-heading" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=11;fontColor=#167C72;fontStyle=1;" value="RECORDING PIPELINE" vertex="1">
+          <mxGeometry height="16" width="230" x="245" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="replay-heading" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=11;fontColor=#167C72;fontStyle=1;" value="BUILT-IN REPLAY" vertex="1">
+          <mxGeometry height="16" width="298" x="747" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="settings-heading" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=11;fontColor=#AD731D;fontStyle=1;" value="SETTINGS &amp;amp; PERSISTENCE" vertex="1">
+          <mxGeometry height="16" width="440" x="245" y="553" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-0" edge="1" parent="1" source="device" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2664A3;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;startArrow=none;startFill=1;" target="scene" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" edge="1" parent="1" source="scene" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2664A3;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;startArrow=none;startFill=1;" target="live" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" edge="1" parent="1" source="scene" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#167C72;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=block;endFill=1;startArrow=none;startFill=1;" target="canvas" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" edge="1" parent="1" source="canvas" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#167C72;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;startArrow=none;startFill=1;" target="encoder" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" edge="1" parent="1" source="encoder" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#167C72;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;startArrow=none;startFill=1;" target="video" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" edge="1" parent="1" source="encoder" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#167C72;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=block;endFill=1;startArrow=none;startFill=1;" target="replay" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" edge="1" parent="1" source="existing" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#167C72;strokeWidth=2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;startArrow=none;startFill=1;" target="replay" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-7" edge="1" parent="1" source="persist" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#AD731D;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;startArrow=block;startFill=1;" target="settings" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-8" edge="1" parent="1" source="settings" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#AD731D;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;startArrow=block;startFill=1;" target="export" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-9" edge="1" parent="1" source="export" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#AD731D;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;startArrow=block;startFill=1;" target="json" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="camera-junction" parent="1" style="ellipse;fillColor=#2664A3;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="3" width="3" x="216" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="right-camera" edge="1" parent="1" source="right" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2664A3;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=1;startArrow=none;startFill=1;" target="camera-junction" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="216" y="163" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="left-camera" edge="1" parent="1" source="left" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2664A3;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=1;startArrow=none;startFill=1;" target="camera-junction" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="216" y="217" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="room-camera" edge="1" parent="1" source="room" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2664A3;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=1;startArrow=none;startFill=1;" target="camera-junction" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="216" y="271" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="camera-bus" edge="1" parent="1" source="camera-junction" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2664A3;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;startArrow=none;startFill=1;" target="device" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="audio-stream" edge="1" parent="1" source="audio" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#167C72;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;startArrow=none;startFill=1;" target="mic" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="audio-to-encoder" edge="1" parent="1" source="mic" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#167C72;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.094;entryY=1;entryDx=0;entryDy=0;endArrow=block;endFill=1;startArrow=none;startFill=1;" target="encoder" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="352" y="404" />
+              <mxPoint x="775" y="404" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="footer" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#516475;fontStyle=0;" value="Logical software architecture  •  Browser permissions, local file access and supported formats may vary." vertex="1">
+          <mxGeometry height="19" width="1215" x="33" y="690" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
