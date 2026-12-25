@@ -44,7 +44,7 @@ Architecture
   Goggles  -------> I/O -------> VFG Player -------> recordings
 
 Complex Architectural Overview - Draw.io
-  View the full design here: 
+  View the full design here: https://drive.google.com/file/d/1uGuZSzudM6_Ksj4gCXbz6_cILQEFZxYV/view?usp=sharing
   Editable Version
 
 Security
