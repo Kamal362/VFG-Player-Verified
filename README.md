@@ -1,100 +1,205 @@
-# Vestibular First Goggle Player
+VFG Player
 
-VFG Player is a client-side application for viewing and recording the left and right cameras on Vestibular First goggles, with an optional webcam and microphone. The application combines the selected feeds into one video and provides a Replay workspace for reviewing local recordings.
+Definition
+  The Vestibular First Goggle Player (VFG Player) is a lightweight, standalone, browser-based application designed to automatically detect and connect to Vestibular First goggles, display live camera feeds, and seamlessly   record, manage, and replay video recordings within a single interface, without requiring additional software or external media players. 
 
-**Current standalone release** — `Vestibular-First-Goggle-Player-main.html`. Download the HTML and open it directly in a desktop browser. The standalone build includes its JavaScript, styles, icons, and logo. It requires no installation, server, account, or internet connection at runtime.
+Key terms
+  VFG: Vestibular First Goggle 
+  UI: User Interface
+  OBS: Open Broadcaster Software 
 
-## Quick start
+Project Tech
+  React 
+  Vanilla JS
+  C++ & Qt framework
+  ML - OpenCV
 
-1. Connect both goggle cameras and any optional webcam. Open the HTML in Chrome or Microsoft Edge.
-2. In **Dual Eye Capture**, click **Enable Cameras** and grant access. If the browser exposes only one approved device, use **Add Camera** to request another. Choose a different camera if the browser presents a selector.
-3. Confirm the Left Eye and Right Eye feeds. Use the camera menus to correct assignments or click **Swap L/R**. Use **Show Top Webcam Feed** to display the room camera.
-4. Set the resolution, video format, zoom, and save location. Check **Record Webcam** to include the webcam in the saved video. Use **Record Audio** and the **Audio** selector to choose whether to capture a microphone.
-5. Click **Start Recording**, then **Stop Recording** to save. Open **Replay** to watch the clip or import earlier recordings. **Help** reopens the guided tour.
+Project Directories
+  Goggle Drive Full Project Path: https://drive.google.com/drive/folders/1trZ2TwexxU8dfAEi9PrORdAWNPGDfghn?usp=sharing
+  GitHub Repo: https://github.com/Kamal362/VFG-Player-Verified.git
 
-## Architecture and source files
 
-The project uses React 18 and TypeScript for UI and state, Tailwind CSS and a small custom stylesheet for layout, and Lucide React for icons. Vite provides the development server and a conventional web build. Browser APIs handle the camera, audio, video encoding, file access, and playback. The application communicates with camera devices through browser media APIs and the operating system's drivers.
+Problems with OBS
+  Not able to play recorded video directly 
+  Different versions of goggles needs different scenes set 
+  Does not automatically detect goggles (needs linking)
+  Too bulky - executable file is about 1.79GB to install
+  Completely depends on the vestibular first template
+  Complexity to setting custom resolution ( individual frames needed to be set)
+  Out source
 
-| Path | Responsibility |
-| --- | --- |
-| `index.html` | HTML shell and React mount element |
-| `src/main.tsx` | Mounts the React application |
-| `src/App.tsx` | Capture UI, permissions, camera assignments, stream lifecycle, canvas composition, saving, and tab navigation |
-| `src/components/FrameView.tsx` | Live video via `srcObject`, preview zoom, and wheel controls |
-| `src/components/ReplayTab.tsx` | Recording list, file import, thumbnails, playback, timeline, volume, mute, and downloads |
-| `src/components/PlayerTour.tsx` | Tour steps, positioning, and clickable highlights |
-| `src/utils/deviceHelpers.ts` | Device matching, resolution and format presets, filenames, thumbnails, and folder scanning |
-| `src/utils/recordingMedia.ts` | Dedicated webcam source for recording and encoder startup fallback |
-| `src/types.ts` | Recording metadata, resolution presets, and format definitions |
-| `src/index.css` | Tailwind directives, base styling, and styles for the tour and recording video source |
-| `vite.config.ts`, `tailwind.config.js`, `postcss.config.js` | Development build and CSS processing configuration |
-| `bundle.cjs` | Standalone HTML packaging script used in the current working tree |
+Alternative - VFG Player
+  Ability to automatically detect connected goggles irrespective of it version (Insight, Pro or Pro+)
+  Can play the recorded video
+  No need for camera relinking 
+  Light-weight executable file 
+  Apply selected resolution to all camera feeds at once.
+  Simple UI, e.g easy to locate recordings, change video in any format, select different resolution 
+  In house
+  Compactible with different OS
 
-## Camera discovery, permissions, and assignment
 
-- On startup, `navigator.mediaDevices.enumerateDevices()` discovers the inputs the browser exposes. The permission button uses `getUserMedia()` to open a camera. The player checks the device list again while that stream is live because browsers may expose an incomplete list immediately after approval.
-- **Add Camera** performs another permission request when fewer than three cameras are available. The player retains streams granted individually so it can use them even if enumeration omits their devices. If the browser returns the same device, the application keeps the existing feed and reports the duplicate. Device identifiers, group information, and labels determine whether a camera is already known. Identical labels can make devices ambiguous if identifiers are withheld.
-- The assignment helper honors manual selections first. It then looks for explicit left/right labels, a recognized webcam, and goggle-camera labels. Remaining cameras can fill open slots in the order returned by the browser. One camera is assigned to at most one slot. If both eye cameras have the same name, verify physical left/right orientation and use **Swap L/R** if needed.
-- For cameras with available device IDs, capture requests use an exact ID with preferred resolution and frame rate. An overconstrained request retries with the same device ID and fewer capture constraints. The browser can negotiate a camera mode different from the requested output dimensions.
-- Device-change events and a return to the window trigger a refresh. Live previews use muted, inline video elements. Webcam preview visibility and webcam recording are separate controls.
+Architecture 
 
-## Recording pipeline
+  Goggles  -------> I/O -------> VFG Player -------> recordings
 
-1. **Prepare.** The app checks for an active eye feed and browser recording support. If **Record Webcam** is selected, it connects a dedicated muted video element to the existing webcam stream and waits for a usable frame. A timeout reports a camera problem instead of silently starting a webcam recording with an empty frame.
-2. **Compose.** A 2D canvas draws both eye feeds side by side at roughly 30 updates per second. The compositor preserves aspect ratio, applies the eye zoom selected at recording start, and aligns the images toward the center with a narrow gap. With webcam capture enabled, the webcam is centered above the eye feeds in a separate row. Thin borders are drawn into the video. The draggable preview divider affects only the live layout.
-3. **Capture and encode.** `canvas.captureStream(30)` supplies a single video track. If audio is enabled and available, the microphone track is added. `MediaRecorder` encodes the combined stream. The app tries the selected format's MIME candidates first, then fallbacks such as WebM, MP4, and the browser's default. If a candidate is rejected when the recorder is created or started, it tries the next candidate. The saved extension follows the detected recording format when it can be mapped.
-4. **Finalize.** The recorder collects chunks in memory, then assembles a Blob and adds the clip and thumbnail to Replay. The app writes to a chosen folder when that API is available and authorized. Otherwise it triggers a browser download. A microphone permission failure can still yield a video-only recording.
+Complex Architectural Overview - Draw.io
+  View the full design here: 
+  Editable Version
 
-At the default 1280 × 720 per-eye setting, the two-eye canvas is **2560 × 720**. Including the webcam adds a 360-pixel row, for **2560 × 1080**. Camera negotiation, canvas dimensions, and encoder support are separate constraints. Higher presets can exceed the practical capacity of some systems and should be tested with the intended hardware.
+Security
+  VFG player is offline
+  Does not depend on the remote server or open any port.
+  No database is incorporated 
 
-## Replay, local data, and the tour
 
-- Replay uses browser video playback for Blob URLs created from completed recordings or imported files. Users can play or pause, stop, seek, mute, adjust volume, and download the selected file. Playback support depends on the file's actual container and codec.
-- **Add Files** uses the file picker. **Scan Desktop / Folder** inspects a user-selected folder through a directory handle or folder-input fallback. Files with recognized video extensions are added to the in-memory list, which deduplicates imported entries by filename and size. Reloading clears the current list. Saved files can be imported again.
-- Recording chunks, imported file references, and permission handles remain local to the current browser session. The app has no upload endpoint or backend. The tour stores a dismissal flag in browser local storage when available. Browser permissions are managed independently of that flag.
-- The tour uses `data-tour` attributes to locate live controls and draw a nonblocking highlight around them. **Next** and **Back** move through capture and replay topics. Finishing or skipping returns the user to **Dual Eye Capture**. **Replay** remains available in the header.
+Version 2.0  - Download here
 
-## Development and builds
 
-Use Node.js 22 or another version supported by the pinned Vite release, with npm. Run commands from the root of the **updated React source tree**. The original React archive predates the later camera, recording, and tour changes. The released HTML contains the compiled app and is ready to open separately.
 
-```sh
-npm ci
-npm run dev
-```
+Reviews - Dec 14, 2026
+  Add a configuration file to store all the user settings - json file 
+  Map the Left camera feed area to Right Eye and vice versa
+  Categorize all the configurations under settings and make a drop down to list all- Left Eye, Right Eye, Resolutions, Format, save path, etc.
+  Eye zoom to the bottom of the camera feed area. 
+  Ability to re-center the eye
+  Remove/Freeze the eye split section 
+  Map 1,2,and 3 to show only right eye, left eye and 3 both cameras respectively.
+  Disabled the highlighting of the file 
+  Add different themes to fit different users - dark, day and system mode 
+  File name prefix - e.g Dr. Ben, PTA Richard or any name set by the user 
+  Full screen play mode 
 
-The dev server defaults to `http://localhost:5173`. To type-check and create the conventional Vite output:
 
-```sh
-npx tsc --noEmit
-npm run build
-npm run preview
-```
+Version 2.6 - Download Here
 
-Vite writes to `dist/`. Use the preview server to inspect that build. For the standalone release, the current packaging script expects the compiled CSS in the source folder's parent and writes the final HTML two levels above the source root:
 
-```sh
-npx tailwindcss -i src/index.css -o ../player.css --minify
-node bundle.cjs
-```
+Reviews (To Do’s) - Dec 9, 2026
+  David
+    Video speed manipulations 
+    Scenes target point functionality to help eye centering - ( + ) button in the middle of the camera feeds 
+    investigate desktop scaling with respect to our player
+    Separate the file saving path from settings - Patrick says no to this 
 
-The packager transpiles the TypeScript and JSX module graph, embeds the production React runtime and application dependencies, and converts module loading to an inline script. It inserts the compiled stylesheet and script into the HTML shell and checks the script syntax before writing the release. The standalone build can be opened by double-clicking the resulting HTML directly.
+  Allie
+    Add our contacts info - email and phone 
+    Stop them from browser zooming 
 
-## Verification and troubleshooting
+  Patrick
+    webcam and audio recording must be allowed by default after a user has already granted permissions. Hint: you can store those permission values to our json files 
+    Adding labels to the bottom of the recorded - left eye, and right eye
+    Scene based recording. E.g  if user is on any scene (left eye or right eye, or both) 
+    Remove the term “feed” from the label “Right Eye Feed” or “Left Eye Feed” and move the labels to the bottom
+    The path in the json file should be the full path of the file name 
+    Save cameras setting and automatically find and apply json settings any  time user runs our application
+    Show full video path and rename the “save path” to “browse…” in our “save path” setting
+    In Replay, the default should not be autoplay. Allow users to click on play before playing, you can make the autoplay checkbox.
+    Add  “Contact Us” near the “help” support@vestibularfirst.com, +1 (215) 667-8990 “
+    Video speed manipulations - play fast, slow, skip and other speed functionalities
+    Scenes target point functionality to help eye centering, make it a little + showing the target point, it should be a checkbox for that functionality in settings 
 
-The current development checks cover simulated camera discovery, individual camera approvals, assignment and swapping, webcam frames in the compositor, encoder startup fallback, and tour navigation. Physical Windows and Edge testing with the goggles remains a separate release check.
+Completed 
+  Almost all the list has successfully been incorporated (version 2.9)
 
-| Check | Expected result |
-| --- | --- |
-| Open the standalone HTML with networking disabled | UI and tour load locally |
-| Approve the webcam and both eye cameras | Three independently assignable feeds appear, subject to browser device exposure |
-| Record with **Record Webcam** off, then with it on and the webcam preview hidden | Eye-only and three-feed recordings both save and play back |
-| Record in Edge with MP4 selected | A playable clip saves. If MP4 startup fails, a supported fallback may save under a different extension |
-| Record with and without **Record Audio** | Audio is present only when enabled and the browser grants microphone access |
-| Finish and skip the tour from Replay | The app returns to Dual Eye Capture and both navigation tabs are available |
+Discovery
+  Working very well with no permissions requirements after refreshing the file on Firefox.
+  Chrome and MS Edge handle their permissions quite differently - wasn’t able to bypass with our current standard (no server needed)
 
-- **Only one camera appears.** Try **Add Camera** or **Rescan Cameras**. Confirm the browser and Windows allow camera access, and close other apps using the same device. The page can open only the cameras the browser exposes or grants.
-- **Recording is choppy or fails to start.** Test a lower resolution or WebM. Check the startup status for encoder errors and play the saved clip to verify the result. Recordings are buffered in memory until saved, so long sessions and high resolutions increase resource use.
-- **Webcam is missing from the recording.** Confirm **Record Webcam** is checked and the Webcam menu has an active assignment. That option is independent of the preview checkbox.
-- **A video imports but will not play.** Try opening the saved file in a player that supports its container and codec, or convert it to a format the current browser can play.
+New review with Patrick - 12/23/2026 (version 2.9)
+  Add rooms views (4 - 7 camera rooms)
+  Add full screen mode at the camera view section
+  Accepted to host the file so that, the browser permission may be stored in the server 
+  catch to prevent (refreshing and replugging repetitions)
+  Good luck!
+
+Latest version 2.9.1 Functionalities - Completed
+
+Download Version 2.9.1 VFG Player Here
+
+  Camera Management
+    Automatic camera detection and assignment.
+    Manual selection of left eye, right eye, and room cameras.
+    Swap left and right eye camera assignments.
+    Camera rescanning and automatic reconnection where permissions allow.
+    Remembering previously selected camera devices.
+  Live Camera Views
+    Six camera viewing modes with keyboard shortcuts:
+      1: Right Eye
+      2: Left Eye
+      3: Room Camera
+      4: Left Eye + Room
+      5: Right Eye + Room
+      6: All Cameras
+    Draggable room camera overlay with minimize and restore controls.
+    Adjustable eye zoom and camera image positioning.
+    Reset zoom and re-center eye images.
+    Optional eye-centering target.
+    Fullscreen live camera viewing.
+  Video Recording
+    Scene-based recording of the selected camera view.
+    Real-time recording of zoom, positioning, and room camera overlay changes.
+    Adjustable recording resolution.
+    Multiple video format options, subject to browser support.
+    Optional microphone audio recording.
+    Custom recording filenames and save locations.
+    Automatic saving to the selected folder or browser downloads.
+  Video Replay
+    Built-in video playback and recording library.
+    Play, pause, stop, and timeline seeking.
+    Adjustable playback speed from 0.25× to 2×.
+    Autoplay control.
+    Volume adjustment and mute functionality.
+    Adjustable video display size and fullscreen playback.
+    Import previously recorded videos.
+    Scan selected folders for recordings.
+    Thumbnail and list viewing modes.
+    Download individual recordings.
+  Settings Management
+    Automatic saving of user preferences.
+    Automatic settings restoration where browser permissions allow.
+    JSON settings export and import.
+    Light, dark, and system-default themes.
+  General Features
+    Standalone browser-based application requiring no additional software installation or backend server.
+    Responsive user interface.
+    Interactive first-time user tutorial.
+    Camera connection and recording status notifications.
+    Integrated technical support contact information.
+  
+  
+Experimenting Restrictions Bypass version for all browsers
+  Functionalities 
+  Custom settings backup folder selection.
+  Portable HTML export with embedded settings for cross-browser transfer.
+  Download the player
+
+My next version - 3.0 with Eye-Tracking Functionality
+Add a custom eye (pupil) tracking plugin
+Map pupil movement in live chart
+Include functionality to track recorded and live videos
+Ability to download the chart in js(browser view), and csv format
+
+
+
+Overview 
+VFG Player uses OpenCV.js 4.11.0 and a custom pupil detector called detectPupil to track pupils in infrared video. The plugin also compares iris texture across frames to estimate clockwise and counterclockwise eye rotation, all offline in the browser for live and recorded video. 
+
+          
+
+Timeline 
+Complete the test model before next year
+
+Completed The Test Mode - Dec 23, 2026
+Download Here
+
+Major elements track after reviewing the test app with Patrick
+Involuntary eye movement
+Videonystagmography (VNG) report 
+Signed up for the course
+
+
+Course materials 
+https://education.vestibularfirst.com/
+
+
+
